@@ -1,9 +1,9 @@
 ## Hi, my name is Daniel Grayburn
 
-**Cloud Engineer | AWS | Kubernetes, Platform & DevOps 
+**Platform Engineer | AWS | Kubernetes, Platform & DevOps 
 Engineering**
 
-AWS Cloud Engineer with ~5 years experience in designing, automating, and operating secure, scalable AWS platforms. Skilled in Kubernetes, EKS, Terraform, Helm, GitOps, Argo CD, CI/CD, Python, Linux, observability, and cloud security. Proven record of improving deployment speed, platform reliability, developer productivity, security, and cloud cost efficiency. Collaborative engineer experienced in working across Development, Data, Security, and Infrastructure teams.
+Platform Engineer with ~5 years experience in designing, automating, and operating secure, scalable AWS platforms. Skilled in Kubernetes, EKS, Terraform, Helm, GitOps, Argo CD, CI/CD, Python, Linux, observability, and cloud security. Proven record of improving deployment speed, platform reliability, developer productivity, security, and cloud cost efficiency. Collaborative engineer experienced in working across Development, Data, Security, and Infrastructure teams.
 
 
 ## Tech Stack
